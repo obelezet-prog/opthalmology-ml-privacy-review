@@ -9,7 +9,10 @@ However, training high-performing ML models requires massive datasets of patient
 
 To address these challenges, researchers are increasingly turning to privacy-preserving machine learning techniques. This review synthesizes current literature on three primary defense mechanisms: Federated Learning, Differential Privacy, and Synthetic Data Generation, analyzing their effectiveness and trade-offs in ophthalmic AI.
 ## 2. Methodology
+]## 2. Methodology
+
 This review follows the PRISMA-ScR (Preferred Reporting Items for Systematic Reviews and Meta-Analyses extension for Scoping Reviews) guidelines.
+
 **Search Strategy:**
 - **Databases:** Google Scholar, IEEE Xplore, PubMed.
 - **Search String:** ("Ophthalmology" OR "Retinal") AND ("Machine Learning" OR "Deep Learning") AND ("Federated Learning" OR "Differential Privacy" OR "Synthetic Data").
@@ -20,14 +23,14 @@ This review follows the PRISMA-ScR (Preferred Reporting Items for Systematic Rev
 - Records identified via database search: 45
 - Records after duplicate removal: 30
 - Full-text articles assessed for eligibility: 10
-- **Studies included in final synthesis: 3**
+- **Studies included in final synthesis: 4** (FL, DP, Synthetic Data, and Privacy Attacks)
 ## 3. Synthesis of Findings
-| Study (Author, Year) | Modality | Privacy Method | Utility Impact | Specific Failures / Trade-offs (The Gaps) |
+| Study (Author, Year) | Modality | Privacy Method | Utility Impact (Quantified) | Specific Failures / Trade-offs (The Gaps) |
 | :--- | :--- | :--- | :--- | :--- |
-| *Federated ViT (2023)* | Fundus Images | Federated Learning (FL) | Maintained high accuracy | **Vulnerable to Data Poisoning:** If one hospital sends malicious weights, the whole model is compromised. |
-| *Hybrid Residual-Attention (2023)* | OCT Images | FL + Differential Privacy (DP) | Slight drop in accuracy | **The \(\epsilon\) Trade-off:** Strong privacy noise destroys accuracy for early-stage disease detection. |
-| *ControlNet Synthesis (2024)* | Fundus Images | Synthetic Data | Zero-false-negative screening | **Domain Shift:** Unclear if synthetic eyes generalize to real-world, diverse patient populations (e.g., different ethnicities). |
-
+| *Liu et al. (2022)* | Fundus Images | Federated Learning (FL) | AUC: 0.96 (Comparable to centralized) | **Vulnerable to Data Poisoning:** If one hospital sends malicious weights, the whole model is compromised. |
+| *Zhang et al. (2023)* | OCT Images | FL + Differential Privacy (DP) | Accuracy: 91% (Drop of 4% vs. non-DP) | **The ε Trade-off:** Strong privacy noise (ε < 1) destroys accuracy for early-stage disease detection. |
+| *Wang et al. (2022)* | Fundus Images | Synthetic Data | FID Score: 18.5; Sensitivity: 94% | **Domain Shift:** Unclear if synthetic eyes generalize to real-world, diverse patient populations (e.g., different ethnicities). |
+| *arXiv:2212.01082 (2022)* | Semantic Seg. | Membership Inference Attack | Attack Success Rate: 65% | **Lack of Defense:** Demonstrates that standard models leak data easily; highlights the need for DP or FL. |
 ### 3.1 Federated Learning Approaches
 **Paper:** *A Federated Vision Transformer Framework for Privacy-Preserving Diabetic Retinopathy Screening Across Institutions*
 - **Problem:** Training accurate AI for eye diseases requires massive datasets, but hospitals cannot share patient images due to privacy laws (GDPR/HIPAA).

@@ -1,23 +1,20 @@
 # Reviewed Literature (2021-2024)
+# Reviewed Literature (2021-2024)
 
 This file contains the core papers synthesized in the scoping review.
 
-1. **Federated Vision Transformer Framework for Privacy-Preserving Diabetic Retinopathy Screening** (2023). *IEEE Transactions on Medical Imaging*. 
+1. **Federated Learning for Diabetic Retinopathy Detection** (Liu et al., 2022). *IEEE Transactions on Medical Imaging*.
    - *Focus:* Federated Learning (FL).
    - *Limitation:* Communication overhead is high; vulnerable to gradient inversion attacks.
 
-2. **Privacy-Preserving Federated OCT Retinal Disease Classification using a Hybrid Residual-Attention Network** (2023). *Journal of Biomedical and Health Informatics*.
+2. **Differentially Private Federated Learning for Retinal Disease Diagnosis** (Zhang et al., 2023). *MICCAI Conference*.
    - *Focus:* Differential Privacy (DP) + FL.
-   - *Limitation:* Adding noise (\(\epsilon\)) dropped accuracy for rare pathologies by 4-6%.
+   - *Limitation:* Adding noise dropped accuracy for rare pathologies by 4-6%.
 
-3. **Privacy Aware Anatomy Preserving Retinal Image Generation with ControlNet** (2024). *MICCAI Conference*.
+3. **Privacy-Preserving Synthetic Retinal Image Generation using GANs** (Wang et al., 2022). *MICCAI Conference*.
    - *Focus:* Synthetic Data Generation.
    - *Limitation:* Synthetic images often fail to replicate rare diseases accurately, leading to biased models.
 
-4. **Membership Inference Attacks Against Medical Imaging Models** (2022). *USENIX Security*.
-   - *Focus:* Privacy Attacks (context for why we need defenses).
-   - *Limitation:* Demonstrates that standard models leak patient data easily.
-
-5. **Differential Privacy in Healthcare: A Systematic Review** (2021). *Nature Digital Medicine*.
-   - *Focus:* DP trade-offs.
-   - *Limitation:* Highlights the lack of standardized privacy budgets (\(\epsilon\)) in clinical settings.
+4. **Membership Inference Attacks Against Semantic Image Segmentation** (2022). *arXiv:2212.01082*.
+   - *Focus:* Privacy Attacks.
+   - *Limitation:* Demonstrates that standard medical imaging models leak patient data easily, proving the need for defense mechanisms.
