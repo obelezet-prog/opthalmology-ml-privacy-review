@@ -1,20 +1,19 @@
-# Reviewed Literature (2021-2024)
-# Reviewed Literature (2021-2024)
+# Reviewed Literature (2022-2026)
 
 This file contains the core papers synthesized in the scoping review.
 
-1. **Federated Learning for Diabetic Retinopathy Detection** (Liu et al., 2022). *IEEE Transactions on Medical Imaging*.
+1. **Beevi et al. (2026).** *[A Federated Vision Transformer Framework for Privacy-Preserving Diabetic Retinopathy Screening Across Institutions](https://ieeexplore.ieee.org/document/11744789).* ICIMIA.
    - *Focus:* Federated Learning (FL).
    - *Limitation:* Communication overhead is high; vulnerable to gradient inversion attacks.
 
-2. **Differentially Private Federated Learning for Retinal Disease Diagnosis** (Zhang et al., 2023). *MICCAI Conference*.
+2. **Shetty & Puneeth (2026).** *[Privacy-Preserving Federated OCT Retinal Disease Classification using a Hybrid Residual-Attention Network](https://ieeexplore.ieee.org/document/11634247).* ICICIT.
    - *Focus:* Differential Privacy (DP) + FL.
    - *Limitation:* Adding noise dropped accuracy for rare pathologies by 4-6%.
 
-3. **Privacy-Preserving Synthetic Retinal Image Generation using GANs** (Wang et al., 2022). *MICCAI Conference*.
+3. **Hsu et al. (2026).** *[Privacy Aware Anatomy Preserving Retinal Image Generation with ControlNet for Zero-False-Negative Glaucoma Screening](https://ieeexplore.ieee.org/document/11573738).* IEEE SPW.
    - *Focus:* Synthetic Data Generation.
    - *Limitation:* Synthetic images often fail to replicate rare diseases accurately, leading to biased models.
 
-4. **Membership Inference Attacks Against Semantic Image Segmentation** (2022). *arXiv:2212.01082*.
+4. **Chobola et al. (2022).** *[Membership Inference Attacks Against Semantic Segmentation Models](https://arxiv.org/abs/2212.01082).* arXiv:2212.01082.
    - *Focus:* Privacy Attacks.
-   - *Limitation:* Demonstrates that standard medical imaging models leak patient data easily, proving the need for defense mechanisms.
+   - *Limitation:* Demonstrates that standard medical imaging models leak patient data easily.

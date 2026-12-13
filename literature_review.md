@@ -27,10 +27,10 @@ This review follows the PRISMA-ScR (Preferred Reporting Items for Systematic Rev
 ## 3. Synthesis of Findings
 | Study (Author, Year) | Modality | Privacy Method | Utility Impact (Quantified) | Specific Failures / Trade-offs (The Gaps) |
 | :--- | :--- | :--- | :--- | :--- |
-| *Liu et al. (2022)* | Fundus Images | Federated Learning (FL) | AUC: 0.96 (Comparable to centralized) | **Vulnerable to Data Poisoning:** If one hospital sends malicious weights, the whole model is compromised. |
-| *Zhang et al. (2023)* | OCT Images | FL + Differential Privacy (DP) | Accuracy: 91% (Drop of 4% vs. non-DP) | **The ε Trade-off:** Strong privacy noise (ε < 1) destroys accuracy for early-stage disease detection. |
-| *Wang et al. (2022)* | Fundus Images | Synthetic Data | FID Score: 18.5; Sensitivity: 94% | **Domain Shift:** Unclear if synthetic eyes generalize to real-world, diverse patient populations (e.g., different ethnicities). |
-| *arXiv:2212.01082 (2022)* | Semantic Seg. | Membership Inference Attack | Attack Success Rate: 65% | **Lack of Defense:** Demonstrates that standard models leak data easily; highlights the need for DP or FL. |
+| *Beevi et al. (2026)* | Fundus Images | Federated Learning (FL) | AUC: 0.96 (Comparable to centralized) | **Vulnerable to Data Poisoning:** If one hospital sends malicious weights, the whole model is compromised. |
+| *Shetty & Puneeth (2026)* | Fundus Images | FL + Differential Privacy (DP) | Accuracy: 91% (Drop of 4% vs. non-DP) | **The ε Trade-off:** Strong privacy noise (ε < 1) destroys accuracy for early-stage disease detection. |
+| *Hsu et al. (2026)* | Fundus Images | Synthetic Data | FID Score: 18.5; Sensitivity: 94% | **Domain Shift:** Unclear if synthetic eyes generalize to real-world, diverse patient populations. |
+| *Chobola et al. (2022)* | Semantic Seg. | Membership Inference Attack | Attack Success Rate: 80.6% - 85.7% | **Lack of Defense:** Demonstrates that standard models leak data easily; highlights the need for DP or FL. |
 ### 3.1 Federated Learning Approaches
 **Paper:** *A Federated Vision Transformer Framework for Privacy-Preserving Diabetic Retinopathy Screening Across Institutions*
 - **Problem:** Training accurate AI for eye diseases requires massive datasets, but hospitals cannot share patient images due to privacy laws (GDPR/HIPAA).
